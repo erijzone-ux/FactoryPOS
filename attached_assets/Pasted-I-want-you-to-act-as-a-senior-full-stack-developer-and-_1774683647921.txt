@@ -1,0 +1,56 @@
+I want you to act as a senior full-stack developer and UI/UX expert.
+
+I already have a basic receipt system in my app, but I want to convert it into a fully professional, modern invoice system for my company.
+
+Your tasks:
+
+1. First, analyze top competitor invoice systems (like Stripe, Shopify, Zoho Invoice, QuickBooks).
+   - Study their invoice layout, structure, and UX
+   - Identify best practices in professional invoicing
+   - Focus on clean design, readability, and business credibility
+
+2. Then redesign my current receipt system into a PROFESSIONAL INVOICE SYSTEM with the following features:
+
+   🔹 Invoice Design (Very Important)
+   - Clean, modern, minimal UI
+   - Company logo at top
+   - Company name, address, contact details
+   - Client/customer details section
+   - Unique Invoice Number (auto-generated)
+   - Invoice Date + Due Date
+   - Product/Service table (Name, Qty, Price, Total)
+   - Subtotal, Tax, Discount, Grand Total
+   - Payment status (Paid / Unpaid / Pending)
+   - Notes / Terms & Conditions section
+   - Signature area (optional)
+
+   🔹 Features
+   - Auto-generate invoice number
+   - Save invoice in database
+   - Export as PDF
+   - Print-friendly layout
+   - Mobile responsive design
+   - Currency formatting
+   - Editable fields before finalizing
+
+3. Improve UX like a premium SaaS product:
+   - Smooth layout spacing
+   - Proper typography
+   - Professional color scheme (luxury feel)
+   - Make it visually appealing (because "jo dikhta hai wo bikta hai")
+
+4. Code Requirements:
+   - Clean, modular, production-ready code
+   - Separate frontend and backend logic
+   - Use best practices
+   - Add comments for clarity
+
+5. Suggest improvements:
+   - What features can make this invoice system better than competitors?
+   - Any automation ideas?
+
+Important:
+Work like a top-level developer, not a beginner.
+Think like you're building a SaaS product.
+
+Now start by analyzing competitors, then redesign and implement the system step by step.

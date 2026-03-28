@@ -1,0 +1,64 @@
+Create a complete Factory POS mobile app using **React Native or Kotlin** with the following requirements:
+
+1️⃣ App Overview:
+- Factory POS for a cone manufacturing factory
+- Staff and Admin roles
+- Mobile-friendly, fast, and simple UI
+- Backend will be PHP + MySQL (API-based)
+
+2️⃣ Login System:
+- Login form for all users (email + password)
+- Role-based redirection:
+  - Admin → Full dashboard (products, production, reports, stock)
+  - Staff → Only sales section (POS) where slips can be generated and printed
+- Prevent staff from accessing admin-only pages
+- Display appropriate error messages for invalid login
+
+3️⃣ Staff Sales Section:
+- Select products from list (searchable)
+- Enter quantity manually
+- Add multiple items to cart
+- Auto-calculate total
+- Save sale via backend API
+- Generate **printable slip / invoice**
+- Show confirmation message after successful save
+
+4️⃣ Admin Dashboard:
+- Total sales, production stats
+- Manage products: add, edit, delete
+- Production entries: add daily production
+- View reports: sales & production, filter by date
+- Export CSV feature
+- Low stock alerts
+
+5️⃣ Backend Integration:
+- All screens must interact with PHP backend via API (fetch/axios or Retrofit)
+- Staff API endpoints: /api/sales, /api/production
+- Admin API endpoints: /api/products, /api/reports
+- Handle JSON responses: 
+  Example: { "status": "success", "message": "Entry saved", "data": [...] }
+
+6️⃣ Navigation:
+- Use proper navigation for React Native (React Navigation) or Kotlin (Jetpack Navigation)
+- Role-based screens only accessible to the right user
+- Staff should not see admin sections in any way
+
+7️⃣ UI/UX:
+- Clean, minimal, professional
+- Large buttons for factory worker usability
+- Mobile-first design
+- Fast loading
+- Optional dark/light toggle
+
+8️⃣ Extras:
+- Logout button
+- Alerts for failed API calls
+- Print slips button (staff)
+- Comments in code for clarity
+- Scalable structure for adding features later
+
+Output Requirements:
+- Full React Native / Kotlin code
+- Role-based navigation implemented
+- Screens: Login, Staff POS (sales + print), Admin Dashboard (all features)
+- All API endpoints as placeholders pointing to backend
